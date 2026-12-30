@@ -2,8 +2,8 @@
 
 Painel executivo de vendas em Python com um chat em português que responde perguntas sobre os dados. A regra do projeto é: **o Python calcula, a IA só explica**.
 
-![Grafico](prints/grafico.png)
-![Chat](prints/chat.png)
+![Painel](prints/painel.png)
+![Graficos](prints/graficos.png)
 
 ## O que o projeto faz
 
